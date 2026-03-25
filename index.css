@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #fde68a;
+  --color-brand-orange: #f97316;
+  --color-brand-dark: #1f2937;
+  --color-brand-light: #f9fafb;
+  --font-sans: 'Outfit', 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-light);
+    color: var(--color-brand-dark);
+    font-family: var(--font-sans);
+  }
+}
